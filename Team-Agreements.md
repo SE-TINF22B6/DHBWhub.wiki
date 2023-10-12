@@ -30,7 +30,7 @@
 * Assistant to PO: [@FurKay00 (Furkan)](https://github.com/FurKay00)
 * Devs:
     * [@JonasEbbinghaus25 (Jonas)] https://github.com/JonasEbbinghaus25)
-    * [@maxschwinghammer (Max)](https://github.com/maxschwinghammer)
+    * [@maxschwinghammer (Max)] (https://github.com/maxschwinghammer)
  
 ## Meetings:
 Weekly on Wednesday 14:00 EST. (every sprint with following review and retrospective)
