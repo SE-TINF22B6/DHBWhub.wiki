@@ -25,13 +25,13 @@
 * GitHub for Project management
 
 ## Our Roles
-* Product Owner: [@Nahlam4 (Josha)](https://github.com/Nahlam4)
-* Scrum-Master: [@denniskp (Dennis)](https://github.com/denniskp)
-* Assistant to PO: [@FurKay00 (Furkan)](https://github.com/FurKay00)
+* Product Owner: [Josha](https://github.com/Nahlam4)
+* Scrum-Master: [Dennis](https://github.com/denniskp)
 * Devs:
-    * [@JonasEbbinghaus25 (Jonas)] https://github.com/JonasEbbinghaus25)
-    * [@maxschwinghammer (Max)] (https://github.com/maxschwinghammer)
+    * [Jonas](https://github.com/JonasEbbinghaus25)
+    * [Max](https://github.com/maxschwinghammer)
+    * [Furkan](https://github.com/FurKay00)
  
 ## Meetings:
-Weekly on Wednesday 14:00 EST. (every sprint with following review and retrospective)
-Smaller more frequent meetings on Mondays and Thursdays 12:20 EST.
+- Weekly on Wednesday 14:00 EST. (every sprint with following review and retrospective)
+- Smaller more frequent meetings on Mondays and Thursdays 12:20 EST.
