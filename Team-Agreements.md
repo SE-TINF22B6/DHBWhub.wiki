@@ -32,7 +32,7 @@
     * [Max](https://github.com/maxschwinghammer)
     * [Furkan](https://github.com/FurKay00)
  
-## Meetings:
+## Meetings
 - Weekly on Wednesday 2:00 PM
 - Every two weeks review and retrospective
 - Smaller more frequent meetings on Mondays and Thursdays 12:20 PM
