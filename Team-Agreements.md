@@ -34,4 +34,4 @@
  
 ## Meetings:
 - Weekly on Wednesday 14:00 (every sprint with following review and retrospective)
-- Smaller more frequent meetings on Mondays and Thursdays 12:20 EST.
+- Smaller more frequent meetings on Mondays and Thursdays 12:20 
