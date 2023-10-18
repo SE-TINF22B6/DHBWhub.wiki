@@ -33,6 +33,6 @@
     * [Furkan](https://github.com/FurKay00)
  
 ## Meetings
-- Weekly on Wednesday 2:00 PM
-- Every two weeks review and retrospective
-- Smaller more frequent meetings on Mondays and Thursdays 12:20 PM
+- Daily's on Mondays and Thursdays 12:20 PM (roughly 15 min)
+- Weekly's on Wednesdays 2:00 PM
+- Sprint Review, Retrospective, Planning and Refinement on every second Wednesday
