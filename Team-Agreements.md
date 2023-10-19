@@ -31,7 +31,9 @@
     * [Jonas](https://github.com/JonasEbbinghaus25)
     * [Max](https://github.com/maxschwinghammer)
     * [Furkan](https://github.com/FurKay00)
- 
+* Designer:
+    * [Max](https://github.com/maxschwinghammer)
+
 ## Meetings
 - Daily's on Mondays and Thursdays 12:20 PM (roughly 15 min)
 - Weekly's on Wednesdays 2:00 PM
