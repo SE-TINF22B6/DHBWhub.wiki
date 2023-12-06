@@ -35,4 +35,4 @@
 ## Meetings
 - Daily's on Mondays and Thursdays 12:20 PM (roughly 15 min)
 - Weekly's on Tuesdays 11:15 PM
-- Sprint Review, Retrospective, Planning and Refinement on every second Tuesday
+- Sprint Review, Retrospective, Planning and Refinement on every second Thursday
