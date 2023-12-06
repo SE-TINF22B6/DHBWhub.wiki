@@ -20,7 +20,7 @@
 * Dependability
 
 ## Which tools are we using?
-* Discord Calls for Sprint Reviews and Refinement
+* Discord Calls for Weeklies and Refinement
 * WhatsApp for short information sharing
 * GitHub for Project management
 
@@ -33,6 +33,6 @@
     * [Furkan](https://github.com/FurKay00)
 
 ## Meetings
-- Daily's on Mondays and Thursdays 12:20 PM (roughly 15 min)
-- Weekly's on Tuesdays 11:15 PM
-- Sprint Review, Retrospective, Planning and Refinement on every second Thursday
+- Dailies on Mondays and Thursdays 12:20 PM (roughly 15 min)
+- Weeklies on Tuesdays 11:15 PM
+- Sprint Review, Retrospective and Planning on every second Thursday
