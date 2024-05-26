@@ -33,6 +33,6 @@
     * [Furkan](https://github.com/FurKay00)
 
 ## Meetings
-- Dailies on Mondays and Thursdays 17:00 (roughly 15 min)
-- Weeklies on Tuesdays 14:15 PM
+- Dailies on Tuesdays and Thursdays 17:00 (roughly 15 min)
+- Weeklies on Mondays 14:15 PM
 - Sprint Review, Retrospective and Planning on every second Thursday
